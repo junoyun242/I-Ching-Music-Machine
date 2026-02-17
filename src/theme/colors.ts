@@ -1,0 +1,15 @@
+export const COLORS = {
+  bgDark: '#0a0a0f',
+  bgPanel: '#12121a',
+  bgPanelLight: '#1a1a2e',
+  metalSilver: '#c0c0c0',
+  metalGold: '#b8860b',
+  neonOrange: '#ff6600',
+  neonCyan: '#00e5ff',
+  neonPink: '#ff1493',
+  neonRed: '#ff3333',
+  textPrimary: '#e0e0e0',
+  textDim: '#666677',
+  borderMetal: '#333344',
+  borderGlow: '#ff660044',
+};

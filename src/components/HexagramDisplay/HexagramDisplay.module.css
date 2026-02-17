@@ -1,0 +1,169 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: fadeSlideIn 0.5s ease-out;
+}
+
+.pairWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.pairLabel {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #00e5ff;
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.3);
+  text-transform: uppercase;
+}
+
+.pairContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.arrow {
+  font-size: 24px;
+  color: #666677;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.hexagram {
+  background: linear-gradient(180deg, #16162a 0%, #0d0d1a 100%);
+  border: 1px solid #333344;
+  border-radius: 4px;
+  padding: 20px 28px;
+  min-width: 180px;
+}
+
+.hexLabel {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #666677;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 16px;
+}
+
+.lineContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.yangLine {
+  width: 100%;
+  height: 8px;
+  background: #c0c0c0;
+  border-radius: 1px;
+  box-shadow: 0 0 4px rgba(192, 192, 192, 0.3);
+}
+
+.yinLine {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.yinSegment {
+  flex: 1;
+  height: 8px;
+  background: #c0c0c0;
+  border-radius: 1px;
+  box-shadow: 0 0 4px rgba(192, 192, 192, 0.3);
+}
+
+.yinGap {
+  width: 16px;
+  flex-shrink: 0;
+}
+
+.movingLine .yangLine,
+.movingLine .yinSegment {
+  background: #ff1493;
+  box-shadow: 0 0 8px rgba(255, 20, 147, 0.5);
+  animation: movingGlow 2s ease-in-out infinite;
+}
+
+.movingDot {
+  font-size: 8px;
+  color: #ff1493;
+  text-shadow: 0 0 6px rgba(255, 20, 147, 0.5);
+  flex-shrink: 0;
+  width: 12px;
+}
+
+.trigrams {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.trigramDivider {
+  width: 40px;
+  height: 1px;
+  background: #333344;
+}
+
+.trigramInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trigramSymbol {
+  font-size: 20px;
+  color: #ff6600;
+}
+
+.trigramName {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes movingGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(255, 20, 147, 0.8), 0 0 32px rgba(255, 20, 147, 0.3);
+  }
+}

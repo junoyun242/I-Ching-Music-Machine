@@ -1,0 +1,134 @@
+.wrapper {
+  animation: fadeSlideIn 0.5s ease-out;
+  animation-delay: 0.2s;
+  animation-fill-mode: both;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.sectionLabel {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+.playBtn {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #00e5ff;
+  padding: 4px 12px;
+  border: 1px solid #00e5ff44;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.playBtn:hover {
+  background: rgba(0, 229, 255, 0.1);
+  box-shadow: 0 0 8px rgba(0, 229, 255, 0.2);
+}
+
+.playing {
+  animation: pulseGlow 1s ease-in-out infinite;
+}
+
+.notes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.noteCard {
+  background: linear-gradient(180deg, #16162a 0%, #0d0d1a 100%);
+  border: 1px solid #333344;
+  border-radius: 4px;
+  padding: 16px 20px;
+  min-width: 140px;
+  text-align: center;
+  animation: fadeSlideIn 0.4s ease-out;
+  animation-fill-mode: both;
+  transition: border-color 0.2s ease;
+}
+
+.noteCard:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+}
+
+.source {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #666677;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.pitch {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #00e5ff;
+  text-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+  margin-bottom: 4px;
+}
+
+.degree {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #666677;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.durationRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.durationSymbol {
+  font-size: 22px;
+  color: #00e5ff;
+  filter: drop-shadow(0 0 4px rgba(0, 229, 255, 0.3));
+}
+
+.duration {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #c0c0c0;
+  padding: 3px 8px;
+  background: rgba(0, 229, 255, 0.05);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  border-radius: 2px;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 4px rgba(0, 229, 255, 0.3); }
+  50% { box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); }
+}

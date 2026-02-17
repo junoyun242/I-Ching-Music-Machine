@@ -1,0 +1,141 @@
+.wrapper {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.backBtn {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #ff6600;
+  padding: 8px 16px;
+  border: 1px solid #333344;
+  border-radius: 4px;
+  background: #12121a;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 24px;
+}
+
+.backBtn:hover {
+  border-color: #ff6600;
+  box-shadow: 0 0 8px #ff660044;
+}
+
+.pageTitle {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #ff6600;
+  margin-bottom: 4px;
+}
+
+.pageSubtitle {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: #666677;
+  margin-bottom: 32px;
+}
+
+.section {
+  margin-bottom: 32px;
+  padding: 20px;
+  background: #12121a;
+  border: 1px solid #333344;
+  border-radius: 6px;
+}
+
+.heading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #00e5ff;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.subheading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #ff1493;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.text {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #c0c0c0;
+  margin-bottom: 8px;
+}
+
+.text em {
+  color: #ff6600;
+  font-style: normal;
+}
+
+.text strong {
+  color: #e0e0e0;
+}
+
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #c0c0c0;
+}
+
+.arrow {
+  color: #ff6600;
+  font-weight: bold;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 12px;
+}
+
+.table th {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #666677;
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid #333344;
+}
+
+.table td {
+  padding: 6px 12px;
+  border-bottom: 1px solid #1a1a2e;
+  color: #c0c0c0;
+}
+
+.table tbody tr:hover {
+  background: #1a1a2e;
+}
+
+.diagram {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #b8860b;
+  background: #0a0a0f;
+  border: 1px solid #333344;
+  border-radius: 4px;
+  padding: 16px;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 8px 0;
+}

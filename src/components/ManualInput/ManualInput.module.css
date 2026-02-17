@@ -1,0 +1,94 @@
+.wrapper {
+  background: linear-gradient(180deg, #16162a 0%, #0d0d1a 100%);
+  border: 1px solid #333344;
+  border-radius: 4px;
+  padding: 16px 20px;
+  min-width: 220px;
+}
+
+.label {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #666677;
+  text-align: center;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.lineNum {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  color: #666677;
+  width: 16px;
+  text-align: right;
+}
+
+.lineToggle {
+  width: 120px;
+  height: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+  border-radius: 2px;
+  transition: background 0.15s;
+}
+
+.lineToggle:hover {
+  background: rgba(255, 102, 0, 0.05);
+}
+
+.yangLine {
+  width: 100%;
+  height: 6px;
+  background: #c0c0c0;
+  border-radius: 1px;
+}
+
+.yinLine {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.yinSeg {
+  flex: 1;
+  height: 6px;
+  background: #c0c0c0;
+  border-radius: 1px;
+}
+
+.yinGap {
+  width: 14px;
+}
+
+.checkLabel {
+  font-family: 'Space Mono', monospace !important;
+  font-size: 11px !important;
+  color: #ff1493 !important;
+}
+
+.checkInput {
+  border-color: #444455 !important;
+  background-color: #0a0a0f !important;
+}
+
+.checkInput:checked {
+  background-color: #ff1493 !important;
+  border-color: #ff1493 !important;
+}
+
+.genButton {
+  font-family: 'Orbitron', sans-serif !important;
+  font-size: 10px !important;
+  letter-spacing: 3px !important;
+  background: transparent !important;
+  border: 1px solid #ff6600 !important;
+  color: #ff6600 !important;
+}
+
+.genButton:hover {
+  background: rgba(255, 102, 0, 0.1) !important;
+}
