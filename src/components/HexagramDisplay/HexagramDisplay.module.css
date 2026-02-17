@@ -3,6 +3,7 @@
   flex-direction: column;
   gap: 24px;
   animation: fadeSlideIn 0.5s ease-out;
+  width: 100%;
 }
 
 .pairWrapper {
@@ -64,8 +65,10 @@
 .line {
   display: flex;
   align-items: center;
-  gap: 8px;
   height: 16px;
+  /* Always reserve space for the dot to prevent layout shift */
+  padding-right: 20px;
+  position: relative;
 }
 
 .lineContent {
@@ -112,8 +115,10 @@
   font-size: 8px;
   color: #ff1493;
   text-shadow: 0 0 6px rgba(255, 20, 147, 0.5);
-  flex-shrink: 0;
-  width: 12px;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .trigrams {
@@ -146,6 +151,24 @@
   color: #999;
   text-transform: uppercase;
   letter-spacing: 2px;
+}
+
+@media (max-width: 480px) {
+  .pairContent {
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+    font-size: 18px;
+  }
+
+  .hexagram {
+    min-width: unset;
+    width: 100%;
+    padding: 16px 20px;
+  }
 }
 
 @keyframes fadeSlideIn {

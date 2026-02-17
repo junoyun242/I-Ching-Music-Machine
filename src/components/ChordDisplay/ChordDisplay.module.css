@@ -119,3 +119,20 @@
   0%, 100% { box-shadow: 0 0 4px rgba(255, 102, 0, 0.3); }
   50% { box-shadow: 0 0 12px rgba(255, 102, 0, 0.6); }
 }
+
+@media (max-width: 480px) {
+  .chords {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .chordCard {
+    min-width: unset;
+    padding: 12px 10px;
+  }
+
+  .chordName {
+    font-size: 18px;
+  }
+}

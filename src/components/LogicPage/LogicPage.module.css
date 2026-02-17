@@ -139,3 +139,29 @@
   white-space: pre;
   margin: 8px 0;
 }
+
+@media (max-width: 480px) {
+  .wrapper {
+    padding: 0 8px;
+  }
+
+  .section {
+    padding: 14px;
+  }
+
+  .pageTitle {
+    font-size: 18px;
+    letter-spacing: 3px;
+  }
+
+  .table th,
+  .table td {
+    padding: 4px 6px;
+    font-size: 11px;
+  }
+
+  .diagram {
+    font-size: 9px;
+    padding: 10px;
+  }
+}

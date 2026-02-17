@@ -132,3 +132,20 @@
   0%, 100% { box-shadow: 0 0 4px rgba(0, 229, 255, 0.3); }
   50% { box-shadow: 0 0 12px rgba(0, 229, 255, 0.6); }
 }
+
+@media (max-width: 480px) {
+  .notes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .noteCard {
+    min-width: unset;
+    padding: 12px 10px;
+  }
+
+  .pitch {
+    font-size: 22px;
+  }
+}

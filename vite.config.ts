@@ -16,8 +16,8 @@ export default defineConfig({
         theme_color: '#0a0a0f',
         background_color: '#0a0a0f',
         display: 'standalone',
-        start_url: '/i-ching-machine/',
-        scope: '/i-ching-machine/',
+        start_url: '/I-Ching-Music-Machine/',
+        scope: '/I-Ching-Music-Machine/',
         icons: [
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512x512.png', sizes: '512x512', type: 'image/png' },
@@ -29,5 +29,5 @@ export default defineConfig({
       },
     }),
   ],
-  base: '/i-ching-machine/',
+  base: '/I-Ching-Music-Machine/',
 })

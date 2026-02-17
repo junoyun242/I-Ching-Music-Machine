@@ -93,3 +93,20 @@
   color: #333344;
   text-align: center;
 }
+
+@media (max-width: 480px) {
+  .container {
+    padding: 24px 12px;
+    gap: 24px;
+  }
+
+  .title {
+    font-size: 22px;
+    letter-spacing: 4px;
+  }
+
+  .subtitle {
+    font-size: 7px;
+    letter-spacing: 3px;
+  }
+}
